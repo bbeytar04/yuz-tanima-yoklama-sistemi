@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Yüz Tanıma Yoklama Sistemi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 20px auto;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        #video {
+            width: 100%;
+            max-width: 640px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            display: block;
+            margin: 10px auto;
+        }
+        button, select {
+            padding: 10px 16px;
+            margin: 6px;
+            cursor: pointer;
+        }
+        #status {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 6px;
+            min-height: 24px;
+        }
+        #status.ok {
+            background-color: #e0ffe0;
+            border: 1px solid #4caf50;
+        }
+        #status.err {
+            background-color: #ffe0e0;
+            border: 1px solid #f44336;
+        }
+        #attendance-list {
+            white-space: pre-wrap;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 8px;
+            margin-top: 10px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Yüz Tanıma Yoklama Sistemi</h1>
+
+    <h3 style="text-align:center;">Ders Seç:</h3>
+    <div style="text-align:center;">
+        <select id="lessonSelect">
+            <option value="Veri Madenciliği">Veri Madenciliği</option>
+            <option value="İşletim Sistemleri">İşletim Sistemleri</option>
+            <option value="Proje Yönetimi">Proje Yönetimi</option>
+            <option value="Sayısal Görüntü İşleme">Sayısal Görüntü İşleme</option>
+            <option value="Siber Güvenlik">Siber Güvenlik</option>
+            <option value="Python Programlama">Python Programlama</option>
+        </select>
+    </div>
+
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="canvas" style="display:none"></canvas>
+
+    <div style="text-align:center">
+        <button id="btnStartCamera">Kamerayı Başlat</button>
+        <button id="btnRecognize">Kameradaki Yüzü Tanı ve Yoklama Al</button>
+        <button id="btnTodayAttendance">Bugünkü Yoklamayı Getir</button>
+    </div>
+
+    <div id="status"></div>
+
+    <h2>Bugünkü Yoklama Listesi</h2>
+    <div id="attendance-list"></div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
