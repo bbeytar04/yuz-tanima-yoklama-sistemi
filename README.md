@@ -95,7 +95,7 @@ Proje geliştirme sürecinde farklı kullanıcılar üzerinde çeşitli testler 
 
 Yapılan denemelerde:
 
-sistemin temel yoklama işlemlerini başarılı şekilde gerçekleştirdiği,
+Sistemin temel yoklama işlemlerini başarılı şekilde gerçekleştirdiği,
 farklı yüz açılarında çalışabildiği,
 bazı durumlarda maske, gözlük ve şapka kullanımında da kullanıcıyı tanımaya devam ettiği gözlemlenmiştir.
 
